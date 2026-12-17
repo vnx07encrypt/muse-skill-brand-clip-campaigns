@@ -1,17 +1,17 @@
 # Muse Skill: Brand Clip Campaigns
 
-Skill buat AI agent (Muse) untuk kerja clipper campaign brand: vetting campaign sebelum join, bangun klip dari footage resmi, serahkan paket bahan berlabel, minta persetujuan preview, lalu publish dan submit sesuai brief.
+An AI-agent skill for brand clipper campaign work: vet the campaign before joining, build the clip from official footage, hand over a labeled package, get preview approval, then publish and submit per the brief.
 
-## Yang dicakup skill ini
-- Cek brief lengkap sebelum join: format kerja (clipper murni / UGC / sound), syarat akun (follower, pin produk, sound wajib), tarif, budget tersisa, minimum views, like rate, dan berapa lama postingan harus tetap live
-- Recheck budget di hari yang sama sebelum jadwalkan upload, karena budget bisa habis di tengah hari
-- Pakai hanya footage yang disediakan campaign, verifikasi wajah/produk dari frame file-nya langsung sebelum dikirim
-- Serahkan bahan bersih tanpa hook terbakar kalau editor mau pasang hook sendiri, plus teks hook siap copy dan caption lengkap
-- QC setiap file sebelum kirim: audio ada dan terdengar, durasi dan resolusi sesuai, tidak ada tulisan asing yang tertinggal
-- Preview dulu sebelum upload, verifikasi hasil di studio platform setelah terjadwal, submit hanya kalau semua threshold brief terpenuhi
+## What this skill covers
+- Read the full brief before joining: work format (pure clipping / UGC / sound), account requirements (followers, product pin, mandatory sound), rate, remaining budget, minimum views, like rate, and how long the post must stay live
+- Recheck budget on the same day before scheduling, because a budget can hit zero by the evening
+- Use only footage the campaign supplies, and verify the face or product from the file's own frames before sending it
+- Hand over clean footage with no burned-in hook when the editor adds their own, plus copy-ready hook text and a full caption
+- QC every file before sending: audio present and audible, duration and resolution right, no foreign text left behind
+- Preview before upload, verify the result in the platform studio after scheduling, submit only when every brief threshold is met
 
-## Cara pakai
-Simpan file SKILL.md di folder skill agent kamu, lalu minta agent mengikuti checklist-nya setiap kali ada campaign clipper baru.
+## How to use
+Save the SKILL.md file in your agent's skill folder, then follow the checklist for every new clipper campaign.
 
-## Catatan
-Skill ini ditulis dari pengalaman kerja clipper beneran: budget campaign yang tutup sebelum klip tayang, bahan tanpa suara, dan hashtag yang tidak jadi link adalah masalah yang checklist ini cegah.
+## Notes
+Written from real clipper work: a campaign budget closing before the clip airs, silent footage, and hashtags that never become links are exactly what this checklist prevents.
